@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JS Calculator — single display</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="./css/index.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="calculator">
+        <div class="display">
+          <div class="current-operand" id="current-operand">0</div>
+        </div>
+
+        <div class="buttons-grid">
+          <button class="clear-btn span-two" data-action="clear">
+            <i class="fas fa-undo-alt"></i> Clear
+          </button>
+          <button class="delete-btn" data-action="delete">
+            <i class="fas fa-backspace"></i> DEL
+          </button>
+          <button class="operation-btn" data-operation="/">
+            <i class="fas fa-divide"></i>
+          </button>
+
+          <button class="number-btn" data-number="7">7</button>
+          <button class="number-btn" data-number="8">8</button>
+          <button class="number-btn" data-number="9">9</button>
+          <button class="operation-btn" data-operation="*">
+            <i class="fas fa-times"></i>
+          </button>
+
+          <button class="number-btn" data-number="4">4</button>
+          <button class="number-btn" data-number="5">5</button>
+          <button class="number-btn" data-number="6">6</button>
+          <button class="operation-btn" data-operation="-">
+            <i class="fas fa-minus"></i>
+          </button>
+
+          <button class="number-btn" data-number="1">1</button>
+          <button class="number-btn" data-number="2">2</button>
+          <button class="number-btn" data-number="3">3</button>
+          <button class="operation-btn" data-operation="+">
+            <i class="fas fa-plus"></i>
+          </button>
+
+          <button class="number-btn span-two" data-number="0">0</button>
+          <button class="number-btn" data-number=".">.</button>
+          <button class="equals-btn" data-action="equals">
+            <i class="fas fa-equals"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <script src="./Js/index.js"></script>
+  </body>
+</html>
